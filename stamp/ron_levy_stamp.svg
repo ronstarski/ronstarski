@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+
+  <!-- Outer serrated ring -->
+  <path d="M 250.000,12.000 L 266.869,35.663 L 287.231,14.930 L 300.191,40.940 L 323.546,23.649 L 332.277,51.366 L 358.050,37.940 L 362.337,66.682 L 389.893,57.454 L 389.631,86.513 L 418.291,81.709 L 413.487,110.369 L 442.546,110.107 L 433.318,137.663 L 462.060,141.950 L 448.634,167.723 L 476.351,176.454 L 459.060,199.809 L 485.070,212.769 L 464.337,233.131 L 488.000,250.000 L 464.337,266.869 L 485.070,287.231 L 459.060,300.191 L 476.351,323.546 L 448.634,332.277 L 462.060,358.050 L 433.318,362.337 L 442.546,389.893 L 413.487,389.631 L 418.291,418.291 L 389.631,413.487 L 389.893,442.546 L 362.337,433.318 L 358.050,462.060 L 332.277,448.634 L 323.546,476.351 L 300.191,459.060 L 287.231,485.070 L 266.869,464.337 L 250.000,488.000 L 233.131,464.337 L 212.769,485.070 L 199.809,459.060 L 176.454,476.351 L 167.723,448.634 L 141.950,462.060 L 137.663,433.318 L 110.107,442.546 L 110.369,413.487 L 81.709,418.291 L 86.513,389.631 L 57.454,389.893 L 66.682,362.337 L 37.940,358.050 L 51.366,332.277 L 23.649,323.546 L 40.940,300.191 L 14.930,287.231 L 35.663,266.869 L 12.000,250.000 L 35.663,233.131 L 14.930,212.769 L 40.940,199.809 L 23.649,176.454 L 51.366,167.723 L 37.940,141.950 L 66.682,137.663 L 57.454,110.107 L 86.513,110.369 L 81.709,81.709 L 110.369,86.513 L 110.107,57.454 L 137.663,66.682 L 141.950,37.940 L 167.723,51.366 L 176.454,23.649 L 199.809,40.940 L 212.769,14.930 L 233.131,35.663 Z" fill="#1B3A6B"/>
+
+  <!-- White background circle -->
+  <circle cx="250" cy="250" r="210" fill="#FFFFFF"/>
+
+  <!-- Outer ring border -->
+  <circle cx="250" cy="250" r="208" fill="none" stroke="#1B3A6B" stroke-width="3"/>
+
+  <!-- Inner ring separator -->
+  <circle cx="250" cy="250" r="182" fill="none" stroke="#1B3A6B" stroke-width="2"/>
+
+  <!-- Decorative thin ring -->
+  <circle cx="250" cy="250" r="178" fill="none" stroke="#1B3A6B" stroke-width="0.7"/>
+
+  <!-- ── TEXT PATHS ── -->
+  <defs>
+    <!-- Top arc: name  (r=195, starts at top) -->
+    <path id="topArc"
+          d="M 55,250
+             A 195,195 0 0,1 445,250"/>
+
+    <!-- Bottom arc: company  (r=192, inverted) -->
+    <path id="botArc"
+          d="M 58,250
+             A 192,192 0 0,0 442,250"/>
+
+    <!-- Mid arc: title (r=155) -->
+    <path id="midArc"
+          d="M 95,250
+             A 155,155 0 0,1 405,250"/>
+  </defs>
+
+  <!-- Name on top arc -->
+  <text font-family="Arial Black, Arial" font-size="22"
+        fill="#1B3A6B" font-weight="900" letter-spacing="2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">
+      RON HAIM LEVI, ADV.
+    </textPath>
+  </text>
+
+  <!-- Company on bottom arc -->
+  <text font-family="Arial, sans-serif" font-size="17"
+        fill="#1B3A6B" font-weight="bold" letter-spacing="1">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">
+      NEGBA URBAN RENEWAL
+    </textPath>
+  </text>
+
+  <!-- Gold star decorators beside name -->
+  <polygon points="250,47 253,56 263,56 255,62 258,71 250,65 242,71 245,62 237,56 247,56"
+           fill="#C49A22"/>
+
+  <!-- Gold dividers at sides -->
+  <circle cx="58"  cy="250" r="5" fill="#C49A22"/>
+  <circle cx="442" cy="250" r="5" fill="#C49A22"/>
+
+  <!-- Logo placeholder circle -->
+  <circle cx="250" cy="230" r="85" fill="#E8E8E8" stroke="#CCCCCC" stroke-width="1.5"/>
+  <text x="250" y="225" text-anchor="middle"
+        font-family="Arial" font-size="15" fill="#8899AA" font-weight="bold">YOUR</text>
+  <text x="250" y="243" text-anchor="middle"
+        font-family="Arial" font-size="15" fill="#8899AA" font-weight="bold">LOGO</text>
+  <text x="250" y="261" text-anchor="middle"
+        font-family="Arial" font-size="10" fill="#BBBBBB">( placeholder )</text>
+
+  <!-- VP title below logo -->
+  <text x="250" y="342" text-anchor="middle"
+        font-family="Arial" font-size="15"
+        fill="#1B3A6B" font-weight="bold" letter-spacing="1.5">
+    VP · URBAN RENEWAL
+  </text>
+
+  <!-- Gold accent lines flanking title -->
+  <line x1="100" y1="328" x2="175" y2="328" stroke="#C49A22" stroke-width="1.5"/>
+  <line x1="325" y1="328" x2="400" y2="328" stroke="#C49A22" stroke-width="1.5"/>
+
+</svg>
